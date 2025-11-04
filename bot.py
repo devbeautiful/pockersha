@@ -25,7 +25,8 @@ logger = logging.getLogger(__name__)
 # --- КОНФИГУРАЦИЯ ---
 load_dotenv()  # Загружаем .env файл
 
-TOKEN = os.getenv("BOT_TOKEN") 
+TOKEN = os.getenv("BOT_TOKEN")
+print("BOT_TOKEN:", TOKEN)
 DB_NAME = "dating_bot.db"
 
 # Определяем этапы диалога (FSM)
